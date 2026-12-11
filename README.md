@@ -62,7 +62,7 @@
       <a href="https://git.io/typing-svg">
         <img src="https://readme-typing-svg.demolab.com?font=Fredoka&weight=600&size=22&pause=999999&color=5B9BD5&center=true&vCenter=true&repeat=false&width=500&lines=%E2%82%8A%CB%9A%E2%8A%B9%F0%9F%93%81+Midterms" alt="Midterms" />
       </a>
-      <p align="center">
+      <p align="left">
         <a href="MIDTERMS LAB TASK/Aguilar - Term 2 - Midterms Lab Task 1.pdf"> • Lab Task 1 - Using 2 Dimensional Array</a><br />
         <a href="MIDTERMS LAB TASK/Aguilar - Term 2 - Midterms Lab Task 2.pdf"> • Lab Task 2 - Using 3 Dimensional Array</a><br />
         <a href="MIDTERMS LAB TASK/Aguilar - Term 2 - Midterms Lab Task 3.pdf"> • Lab Task 3 - Java Methods</a><br />
@@ -74,7 +74,7 @@
       <a href="https://git.io/typing-svg">
         <img src="https://readme-typing-svg.demolab.com?font=Fredoka&weight=600&size=22&pause=999999&color=5B9BD5&center=true&vCenter=true&repeat=false&width=500&lines=Finals+%F0%9F%93%81%E2%8A%B9%CB%9A%E2%82%8A" alt="Finals" />
       </a>
-      <p align="center">
+      <p align="left">
         <a href="FINAL_FILE_1_LINK"> • Placeholder for Finals Lab Task </a><br />
         <a href="FINAL_FILE_2_LINK"> • Placeholder for Finals Lab Task</a>
       </p>
