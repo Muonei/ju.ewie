@@ -65,6 +65,8 @@
       <p align="center">
         <a href="MIDTERMS LAB TASK/Aguilar - Term 2 - Midterms Lab Task 1.pdf"> • Lab Task 1 - Using 2 Dimensional Array</a><br />
         <a href="MIDTERMS LAB TASK/Aguilar - Term 2 - Midterms Lab Task 2.pdf"> • Lab Task 2 - Using 3 Dimensional Array</a><br />
+        <a href="MIDTERMS LAB TASK/Aguilar - Term 2 - Midterms Lab Task 3.pdf"> • Lab Task 3 - Java Methods</a><br />
+        <a href="MIDTERMS LAB TASK/Aguilar - Term 2 - Midterms Lab Task 4.pdf"> • Lab Task 4 - Exceptions and Recursions</a><br />
       </p>
     </td>
     <td width="50%" align="center" valign="top">
